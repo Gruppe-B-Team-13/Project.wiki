@@ -1,6 +1,6 @@
 # **Projektarbeit**
 **Projektarbeit Anwendungsentwicklung in Python**
-**Hotel Reservation**
+**- Hotel Reservation**
 
 ## Mitglieder
 * Ramiro Gonzalez
