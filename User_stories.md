@@ -94,10 +94,3 @@ Wir haben alle Anforderungen in **User-Stories** (im *Als …, möchte ich …, 
 
 ---
 
-### Naechste Schritte
-
-1. **Akzeptanzkriterien verfeinern**: Jede Story bekommt klare „Given-When-Then“-Szenarien fuers Testing.  
-2. **Sprint-Backlog**: Wir ordnen die *Must-Have* Stories in Sprint 1-3 ein.  
-3. **Burndown-Chart**: Optional GitHub-Projects aktivieren.
-
-Wenn ihr weitere Details (z. B. vollständige Gherkin-Cases oder eine Release-Roadmap) benötigt, sagt einfach Bescheid – wir ergänzen die Doku Schritt für Schritt.
